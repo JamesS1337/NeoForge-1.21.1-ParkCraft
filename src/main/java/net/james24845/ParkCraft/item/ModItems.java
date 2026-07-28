@@ -16,11 +16,14 @@ public class ModItems {
     public static final DeferredItem<Item> RAW_BISMUTH = ITEMS.register("raw_bismuth",
             () -> new Item(new Item.Properties())); // raw bismuth
 
+    //public static final DeferredItem<Item> STEEL_INGOT = ITEMS.register( "steel_ingot",
+      //      ()) -> new Item(newItem.Properties()));
+    public static final DeferredItem<Item> STEEL_INGOT = ITEMS.register("steel_ingot",
+            () -> new Item(new Item.Properties()));
 
     //creating some new items ** BELOW ARE RAW MATERIALS FOR COASTERS **
 
-    public static final DeferredItem<Item> STEEL_INGOT = ITEMS.register("steel_ingot",
-            () -> new Item(new Item.Properties())); // steel Ingot
+
 
     /*/
     Steel Ingots will be a basic material for use in the coaster infrastructure themselves,
